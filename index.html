@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karel De Goma | Artist Portfolio</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script src="https://lucide.dev/icons/music"></script>
+    <script src="https://lucide.dev/icons/instagram"></script>
+    <script src="https://lucide.dev/icons/mail"></script>
+
+
+    <script>
+        config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'hot-pink': '#FF69B4',
+                        'header-pink': '#D6336C',
+                        'light-pink': '#FFFFFF',
+                        'lightest-pink': '#AA336A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+
+    <style>
+        body {
+            background-color: #AA336A;
+        }
+
+        .container-xl {
+            max-width: 1200px;
+        }
+    </style>
+
+
+</head>
+
+
+
+<body class="font-sans text-white antialiased">
+
+
+<header class="bg-header-pink shadow-lg sticky top-0 z-50">
+    <div class="container-xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold text-white tracking-wider">
+            Portfolio
+        </div>
+        <nav class="space-x-1">
+
+            <a href="#home" id="nav-home" class="nav-link px-3 py-2 rounded-lg text-white hover:bg-pink-600 transition duration-150 font-medium">Home</a>
+            <a href="#about" id="nav-about" class="nav-link px-3 py-2 rounded-lg text-white hover:bg-pink-600 transition duration-150 font-medium">About</a>
+            <a href="#works" id="nav-works" class="nav-link px-3 py-2 rounded-lg text-white hover:bg-pink-600 transition duration-150 font-medium">Works</a>
+            <a href="#services" id="nav-services" class="nav-link px-3 py-2 rounded-lg text-white hover:bg-pink-600 transition duration-150 font-medium">Services</a>
+        </nav>
+    </div>
+</header>
+
+
+<main class="container-xl mx-auto px-4 sm:px-6 lg:px-8">
+
+
+    <section id="home" class="py-16 text-center">
+        <div class="mb-6 mx-auto w-32 h-32 rounded-full overflow-hidden border-4 border-hot-pink shadow-xl">
+
+            <img src="images/profile%20picture/photo%20of%20me.png" alt="Profile Avatar" class="w-full h-full object-cover">
+        </div>
+        <h1 class="text-5xl font-extrabold text-white mb-2">
+            Hi, I'm <span class="text-hot-pink">Karel De Goma (rel)</span>
+        </h1>
+        <p class="text-lg text-gray-300 mb-8 max-w-xl mx-auto">
+            An artist who loves to create what I imagined. Been drawing since I remembered and wished to be recognized.
+        </p>
+        <a href="#works" class="inline-block px-8 py-3 bg-hot-pink text-white font-semibold rounded-lg shadow-md hover:bg-pink-600 transition duration-300 transform hover:scale-105">
+            My Works
+        </a>
+    </section>
+
+    <section id="about" class="bg-header-pink rounded-xl shadow-inner p-8 mb-12 border-l-4 border-white">
+        <h2 class="text-3xl font-bold text-white mb-4 text-center">About Me</h2>
+        <p class="text-center max-w-3xl mx-auto text-lg leading-relaxed mb-6 text-gray-200">
+            As a passionate digital artist and 3D modeler, I specialize in bringing characters and concepts to life through vibrant illustrations and detailed virtual environments. My commitment to continuous learning and mastery of new tools ensures that every project I undertake meets the highest standard of creativity and technical excellence. I am currently seeking a role where I can contribute my unique artistic vision to a dynamic team.
+        </p>
+
+
+        <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 pt-4 border-t border-white/30">
+            <a href="https://www.tiktok.com/@eddi3sbats__" target="_blank" class="text-white hover:text-hot-pink transition duration-150 transform hover:scale-105 flex items-center space-x-2 font-medium">
+                <i data-lucide="music-4" class="w-6 h-6"></i>
+                <span>TikTok</span>
+            </a>
+            <a href="https://www.instagram.com/eddi3sbats/" target="_blank" class="text-white hover:text-hot-pink transition duration-150 transform hover:scale-105 flex items-center space-x-2 font-medium">
+                <i data-lucide="instagram" class="w-6 h-6"></i>
+                <span>Instagram</span>
+            </a>
+            <a href="mailto:kareldegoma456@gmail.com" class="text-white hover:text-hot-pink transition duration-150 transform hover:scale-105 flex items-center space-x-2 font-medium">
+                <i data-lucide="mail" class="w-6 h-6"></i>
+                <span>kareldegoma456@gmail.com</span>
+            </a>
+        </div>
+
+
+    </section>
+
+
+    <section id="works" class="py-12">
+        <h2 class="text-4xl font-extrabold text-white mb-10 text-center">My Portfolio Collections</h2>
+
+
+        <div id="work-tabs" class="flex justify-center flex-wrap gap-4 mb-10 border-b-2 border-light-pink pb-4">
+
+            <button
+                    onclick="showCategory('artworks')"
+                    class="category-btn active px-6 py-3 text-lg font-semibold rounded-full transition duration-300"
+                    data-category="artworks">
+                My Artworks
+            </button>
+            <button
+                    onclick="showCategory('3dmodeling')"
+                    class="category-btn px-6 py-3 text-lg font-semibold rounded-full transition duration-300"
+                    data-category="3dmodeling">
+                3D Modeling
+            </button>
+            <button
+                    onclick="showCategory('conceptdesign')"
+                    class="category-btn px-6 py-3 text-lg font-semibold rounded-full transition duration-300"
+                    data-category="conceptdesign">
+                Concept Design
+            </button>
+        </div>
+
+        <
+        <div id="works-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+
+        </div>
+
+        <div id="loading-message" class="text-center mt-10 text-gray-300 hidden">Loading works...</div>
+
+    </section>
+
+
+
+    <section id="services" class="py-12 bg-light-pink rounded-xl shadow-inner p-8 mb-12 border-l-4 border-hot-pink">
+        <h2 class="text-4xl font-extrabold text-gray-800 mb-10 text-center">Services Offered</h2>
+
+        <div class="max-w-md mx-auto space-y-4">
+
+            <button class="w-full py-3 bg-light-pink text-gray-700 font-medium rounded-lg shadow-md border border-hot-pink/50 hover:bg-hot-pink hover:text-white transition duration-200">
+                Character Illustration
+            </button>
+            <button class="w-full py-3 bg-light-pink text-gray-700 font-medium rounded-lg shadow-md border border-hot-pink/50 hover:bg-hot-pink hover:text-white transition duration-200">
+                Concept Art Development
+            </button>
+            <button class="w-full py-3 bg-light-pink text-gray-700 font-medium rounded-lg shadow-md border border-hot-pink/50 hover:bg-hot-pink hover:text-white transition duration-200">
+                Digital Drawing & Painting
+            </button>
+            <button class="w-full py-3 bg-light-pink text-gray-700 font-medium rounded-lg shadow-md border border-hot-pink/50 hover:bg-hot-pink hover:text-white transition duration-200">
+                3D Model Rendering
+            </button>
+        </div>
+    </section>
+
+
+</main>
+
+
+<footer class="mt-16 bg-header-pink text-white py-8">
+    <div class="container-xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="mb-4 text-lg font-semibold">&copy; 2025 Karel De Goma Portfolio. All rights reserved.</p>
+
+        <div class="flex justify-center space-x-6 mb-4">
+
+            <a href="https://www.tiktok.com/@eddi3sbats__" target="_blank" class="text-white hover:text-gray-200 transition duration-150">
+                <i data-lucide="music-4" class="w-6 h-6"></i>
+            </a>
+            <a href="https://www.instagram.com/eddi3sbats/" target="_blank" class="text-white hover:text-gray-200 transition duration-150">
+                <i data-lucide="instagram" class="w-6 h-6"></i>
+            </a>
+            <a href="mailto:kareldegoma456@gmail.com" class="text-white hover:text-gray-200 transition duration-150">
+                <i data-lucide="mail" class="w-6 h-6"></i>
+            </a>
+        </div>
+
+        <p class="text-sm">Contact: kareldegoma456@gmail.com | Location: Manila, Philippines</p>
+    </div>
+</footer>
+
+
+
+
+<script>
+
+
+    const portfolioData = {
+        artworks: [
+
+            {
+                title: "Junhee (Digital Portrait)",
+                color: "FFC0CB",
+                text: "Portrait",
+                imageFile: "images/My Artworks/junhee.png"
+            },
+            {
+                title: "Squid Game Fan Art",
+                color: "FFB6C1",
+                text: "FanArt",
+                imageFile: "images/My Artworks/squidgame.png"
+            },
+            {
+                title: "Villains of Squid Game",
+                color: "98FB98",
+                text: "Sketch",
+                imageFile: "images/My Artworks/villains of squidgame.png"
+            },
+            {
+                title: "Haunted House SG",
+                color: "F08080",
+                text: "Ink",
+                imageFile: "images/My Artworks/haunted_house_sg (2).png"
+            },
+            {
+                title: "Wi Jeong-sook & More",
+                color: "FFA07A",
+                text: "Sheet",
+                imageFile: "images/My Artworks/wi_jeong-sook_lim_hyun-joon_.png"
+            },
+            {
+                title: "Yoo Mi-ni & Yoo Man-soo",
+                color: "ADD8E6",
+                text: "Landscape",
+                imageFile: "images/My Artworks/yoo_mi-ri_yoo_man-soo_.png"
+            },
+        ],
+        '3dmodeling': [
+
+            {
+                title: "Medieval Weapon Model",
+                color: "A9A9A9",
+                text: "Weapon",
+                imageFile: "images/3D Modeling/medieval_weapon.png"
+            },
+            {
+                title: "Low Poly Environment",
+                color: "90EE90",
+                text: "PolyEnv",
+                imageFile: "images/3D Modeling/environment.png"
+            },
+            {
+                title: "Gihun Fox 3D Character",
+                color: "6495ED",
+                text: "Rig",
+                imageFile: "images/3D Modeling/gihun_fox.png"
+            },
+            {
+                title: "Gihun & Sangwoo 3D Model",
+                color: "F5DEB3",
+                text: "Arch",
+                imageFile: "images/3D Modeling/gihun_sangwoo.png"
+            }
+        ],
+        conceptdesign: [
+
+            {
+                title: "Basketball Scene Concept",
+                color: "800080",
+                text: "Mecha",
+                imageFile: "images/Concept Art/basketball_scene.png"
+            },
+            {
+                title: "Brian Character Sheet",
+                color: "9370DB",
+                text: "Costume",
+                imageFile: "images/Concept Art/brian_charactersheet.png"
+            },
+            {
+                title: "Gqhir Room Design",
+                color: "20B2AA",
+                text: "Vehicle",
+                imageFile: "images/Concept Art/ophir_room.png"
+            },
+            {
+                title: "Science Class Concept",
+                color: "CD5C5C",
+                text: "Map",
+                imageFile: "images/Concept Art/science_class.png"
+            },
+        ]
+    };
+
+
+
+    const worksGrid = document.getElementById('works-grid');
+    const categoryButtons = document.querySelectorAll('.category-btn');
+
+
+    function renderWorks(data) {
+        return data.map(item => {
+            let imageSrc;
+
+            // --- IMAGE PATH LOGIC ---
+            // If 'imageFile' property exists in the data, use it as the source.
+            if (item.imageFile) {
+                imageSrc = item.imageFile;
+            } else {
+                // Otherwise, fall back to the dynamic placeholder image.
+                // Note: The color and text properties are only for generating this placeholder URL
+                imageSrc = `https://placehold.co/400x400/${item.color}/4B0082?text=${item.text}`;
+            }
+            // --- END IMAGE PATH LOGIC ---
+
+            return `
+                <div class="work-card bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden group">
+                    <div class="aspect-square bg-gray-100 flex items-center justify-center">
+                        <!-- Use the calculated image source (imageSrc) here -->
+                        <img src="${imageSrc}"
+                             alt="${item.title}"
+                             class="w-full h-full object-cover group-hover:scale-[1.05] transition duration-500 transform cursor-pointer">
+                    </div>
+                    <div class="p-3 border-t border-light-pink text-center">
+                        <h3 class="text-md font-semibold text-hot-pink">${item.title}</h3>
+                    </div>
+                </div>
+                `;
+        }).join('');
+    }
+
+    // Main function to switch the displayed category in the Works section
+    function showCategory(category) {
+        worksGrid.innerHTML = ''; // Clear existing content
+        document.getElementById('loading-message').classList.remove('hidden');
+
+        // Logic to set the active state on the category button
+        categoryButtons.forEach(btn => {
+            btn.classList.remove('bg-hot-pink', 'text-white', 'hover:bg-pink-600');
+            btn.classList.add('bg-light-pink', 'text-gray-700', 'hover:bg-hot-pink', 'hover:text-white');
+            if (btn.getAttribute('data-category') === category) {
+                btn.classList.add('bg-hot-pink', 'text-white');
+                btn.classList.remove('bg-light-pink', 'text-gray-700');
+            }
+        });
+
+        // Delay to simulate loading and then render the works
+        setTimeout(() => {
+            const data = portfolioData[category];
+            if (data) {
+                worksGrid.innerHTML = renderWorks(data);
+            } else {
+                worksGrid.innerHTML = '<p class="col-span-full text-center text-gray-500 mt-8">No works found for this category.</p>';
+            }
+            document.getElementById('loading-message').classList.add('hidden');
+        }, 300);
+
+    }
+
+    // --- UTILITY: Scroll Spy and Smooth Scrolling ---
+
+    // 1. Smooth Scrolling for Internal Links
+    document.querySelectorAll('.nav-link, a[href^="#"]:not(.nav-link)').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            document.querySelector(targetId).scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
+    });
+
+    // 2. Interactive Navigation / Scroll Spy Logic
+    const sections = document.querySelectorAll('main section');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const HEADER_HEIGHT = 80; // Used to adjust scroll position offset
+
+    function setActiveNav() {
+        let current = 'home';
+
+        sections.forEach(section => {
+            const rect = section.getBoundingClientRect();
+
+            if (rect.top <= HEADER_HEIGHT && rect.bottom > HEADER_HEIGHT) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        // Update classes on navigation links
+        navLinks.forEach(link => {
+            link.classList.remove('bg-pink-600');
+            if (link.getAttribute('href').includes(current)) {
+                link.classList.add('bg-pink-600');
+            }
+        });
+    }
+
+    // --- Initialization ---
+
+    // Attach scroll spy listener
+    window.addEventListener('scroll', setActiveNav);
+    window.addEventListener('load', setActiveNav);
+
+    // Load the default category (My Artworks) on page load
+    window.addEventListener('load', () => showCategory('artworks'));
+
+</script>
+<!-- === END JAVASCRIPT LOGIC BLOCK === -->
+</body>
+</html>
